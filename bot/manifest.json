@@ -1,0 +1,612 @@
+[
+  {
+    "file": "parts/00_core.py",
+    "title": "Core imports, storage, identity and permission checks",
+    "source_line": 0
+  },
+  {
+    "file": "parts/01_data.py",
+    "title": "Static language, country and reference data",
+    "source_line": 1038
+  },
+  {
+    "file": "parts/02_utilities.py",
+    "title": "Utility helpers and message parsing",
+    "source_line": 8720
+  },
+  {
+    "file": "parts/03_moderation.py",
+    "title": "Group protection, locks and moderation commands",
+    "source_line": 9031
+  },
+  {
+    "file": "parts/04_callbacks.py",
+    "title": "Callback-query handlers and controls",
+    "source_line": 12125
+  },
+  {
+    "file": "parts/05_custom_commands.py",
+    "title": "Custom commands, replies and role rules",
+    "source_line": 13302
+  },
+  {
+    "file": "parts/06_fun.py",
+    "title": "Entertainment and user interaction",
+    "source_line": 14630
+  },
+  {
+    "file": "parts/07_games.py",
+    "title": "Games, quizzes and bank systems",
+    "source_line": 15351
+  },
+  {
+    "file": "parts/08_menus.py",
+    "title": "Source menu, bot menu and navigation",
+    "source_line": 18902
+  },
+  {
+    "file": "parts/09_mute_whisper.py",
+    "title": "Mute, whisper and private-message handlers",
+    "source_line": 20495
+  },
+  {
+    "file": "parts/10_bot_settings.py",
+    "title": "Per-bot names and developer settings",
+    "source_line": 21247
+  },
+  {
+    "file": "parts/11_ranks_welcome.py",
+    "title": "Ranks, welcome, whispers and rank controls",
+    "source_line": 21823
+  },
+  {
+    "file": "parts/12_source_identity.py",
+    "title": "Source identity, bot start cards and media",
+    "source_line": 23333
+  },
+  {
+    "file": "parts/13_assistant_player.py",
+    "title": "Assistant account, music and playback",
+    "source_line": 24457
+  },
+  {
+    "file": "parts/14_safety_controls.py",
+    "title": "Chat locks, privacy and developer flows",
+    "source_line": 26079
+  },
+  {
+    "file": "parts/15_welcome_games.py",
+    "title": "Welcome messages, image pools and game flows",
+    "source_line": 26715
+  },
+  {
+    "file": "parts/16_forced_sub.py",
+    "title": "Mandatory subscription controls and checks",
+    "source_line": 27617
+  },
+  {
+    "file": "parts/17_developer_panel.py",
+    "title": "Developer panel and bot management",
+    "source_line": 28081
+  },
+  {
+    "file": "parts/18_moderator_addons.py",
+    "title": "Moderator tools and anti-abuse add-ons",
+    "source_line": 28572
+  },
+  {
+    "file": "parts/19_interactive_menus.py",
+    "title": "Interactive menus, rankings and game cards",
+    "source_line": 29644
+  },
+  {
+    "file": "parts/20_bank_top.py",
+    "title": "Bank, top lists and group-specific systems",
+    "source_line": 30144
+  },
+  {
+    "file": "parts/21_source_programmer.py",
+    "title": "Fixed source-programmer role and controls",
+    "source_line": 31126
+  },
+  {
+    "file": "parts/22_factory_panel.py",
+    "title": "Legacy in-bot factory panel (restricted by hooks)",
+    "source_line": 32173
+  },
+  {
+    "file": "parts/23_channel_admins.py",
+    "title": "Channel admins (promote/demote, saved ranks) and channel anti-purge",
+    "source_line": 0
+  },
+  {
+    "file": "parts/24_multi_platform.py",
+    "title": "Multi-platform playback resolver with fallbacks (Piped/Invidious/SoundCloud, Spotify-style links)",
+    "source_line": 0
+  },
+  {
+    "file": "parts/25_channel_media.py",
+    "title": "Child bots consume factory-downloaded shared media files",
+    "source_line": 0
+  },
+  {
+    "file": "parts/26_ui_bank_enhancements.py",
+    "title": "Toggle status indicators, menu navigation, and reply-based balance lookup",
+    "source_line": 0
+  },
+  {
+    "file": "parts/27_role_policy.py",
+    "title": "Limited manager controls and Telegram moderation-right checks",
+    "source_line": 0
+  },
+  {
+    "file": "parts/28_permission_sync.py",
+    "title": "Keep source-programmer admin rights aligned with bot permissions",
+    "source_line": 0
+  },
+  {
+    "file": "parts/29_start_ui_fixes.py",
+    "title": "Start screen: display-name fallback and coloured buttons that survive rejected user links",
+    "source_line": 0
+  },
+  {
+    "file": "parts/30_reply_dedup.py",
+    "title": "Block duplicate reply keywords across normal, random, global and global-random replies",
+    "source_line": 0
+  },
+  {
+    "file": "parts/31_fun_fix.py",
+    "title": "Fun system and spit command: safe HTML/media sending, no silent failures, disabled-fun hint",
+    "source_line": 0
+  },
+  {
+    "file": "parts/32_replies_menu.py",
+    "title": "Replies commands page in the new dash/brackets look (photo caption friendly)",
+    "source_line": 0
+  },
+  {
+    "file": "parts/33_chat_registry.py",
+    "title": "Groups/channels registry rebuild and verification through the Bot API (startup, 6-hourly, «فحص المحادثات»)",
+    "source_line": 0
+  },
+  {
+    "file": "parts/34_admin_title.py",
+    "title": "Promote admin with a custom title: «رفع ادمن جوكر» (requires add-admins permission)",
+    "source_line": 0
+  },
+  {
+    "file": "parts/35_plain_fun.py",
+    "title": "Entertainment commands as plain text (no ◂/فزورة:/العقاب: prefixes), private and groups",
+    "source_line": 0
+  },
+  {
+    "file": "parts/36_quick_pin.py",
+    "title": "Quick pin: any admin replies «ث» / «ثبت» to pin the message",
+    "source_line": 0
+  },
+  {
+    "file": "parts/37_play_ask.py",
+    "title": "Bare «شغل» asks for the song name (like Al-Naqeeb bot)",
+    "source_line": 0
+  },
+  {
+    "file": "parts/38_channel_protection.py",
+    "title": "Channel protection: delete-only locks (forward/porn/insults/links/photos) and chat lock, owner-confirmed",
+    "source_line": 0
+  },
+  {
+    "file": "parts/39_programmer_admin_mute.py",
+    "title": "Programmer-only admin mute: «كتم ادمن» / «الغاء كتم ادمن» / «الادمنيه المكتومين» (auto-delete messages)",
+    "source_line": 0
+  },
+  {
+    "file": "parts/40_private_downloads.py",
+    "title": "Private /song and /video downloads (ask-then-download flow, convert-to-audio button) and bot command menu",
+    "source_line": 0
+  },
+  {
+    "file": "parts/41_channel_replies.py",
+    "title": "Channel replies: «بوت» call reply + heart, bare «شغل»/«بحث» asks for the song name",
+    "source_line": 0
+  },
+  {
+    "file": "parts/42_adhan.py",
+    "title": "Adhan: Cairo prayer times, sticker + message, adhan audio in the voice call via assistant",
+    "source_line": 0
+  },
+  {
+    "file": "parts/43_admin_fast_check.py",
+    "title": "Fast admin verification: 3s TTL + background poller for active chats (removes demoted admins quickly)",
+    "source_line": 0
+  },
+  {
+    "file": "parts/44_fsub_strong.py",
+    "title": "Strong forced-subscription check: retry, grace for confirmed members, double-check before prompting",
+    "source_line": 0
+  },
+  {
+    "file": "parts/46_storage_group_once.py",
+    "title": "One storage group per bot, owner invite sent once, no setup errors sent to users",
+    "source_line": 0
+  },
+  {
+    "file": "parts/47_groupcall_invalid_fix.py",
+    "title": "GROUPCALL_INVALID: reset cached call and retry, Arabic-only messages, no raw errors to users or dev group",
+    "source_line": 0
+  },
+  {
+    "file": "parts/48_live_telegram_rank.py",
+    "title": "Group owner and full-rights admins are recognised from live Telegram status",
+    "source_line": 0
+  },
+  {
+    "file": "parts/49_live_admin_truth.py",
+    "title": "Live Telegram admin truth: instant owner/admin recognition and instant revoke on demotion",
+    "source_line": 0
+  },
+  {
+    "file": "parts/50_started_card.py",
+    "title": "Publishes the storage-group link for the factory's started-bot card",
+    "source_line": 0
+  },
+  {
+    "file": "parts/51_not_modified_guard.py",
+    "title": "Same-content message edits no longer raise MESSAGE_NOT_MODIFIED",
+    "source_line": 0
+  },
+  {
+    "file": "parts/52_owner_vs_programmer.py",
+    "title": "المطور = صاحب البوت من المصنع، مبرمج السورس/مطور السورس = مبرمج السورس (زر start + الجروبات)",
+    "source_line": 0
+  },
+  {
+    "file": "parts/53_channel_adder.py",
+    "title": "Channels: admin who added the bot controls protection, prayer message on add and on «.»",
+    "source_line": 0
+  },
+  {
+    "file": "parts/54_no_assistant_notice.py",
+    "title": "Hourly pinned DM to the bot owner while no assistant account is linked",
+    "source_line": 0
+  },
+  {
+    "file": "parts/55_photo_fallbacks.py",
+    "title": "Bot photo order (set photo, bot profile, owner, source programmer) and source channel photo when no source video",
+    "source_line": 0
+  },
+  {
+    "file": "parts/56_stats_section.py",
+    "title": "قسم الاحصائيات: المجموعات / المستخدمين / القنوات داخل زر واحد في لوحة المطور",
+    "source_line": 0
+  },
+  {
+    "file": "parts/57_speed.py",
+    "title": "Parallel forced-subscription verification (all channels asked at once)",
+    "source_line": 0
+  },
+  {
+    "file": "parts/58_chat_discovery.py",
+    "title": "Auto-discovery of the groups/channels the bot already belongs to (factory-wide pool + assistant dialogs, verified through the Bot API)",
+    "source_line": 0
+  },
+  {
+    "file": "parts/59_instant_photo.py",
+    "title": "Instant profile photos: Telegram is asked on every use and the cached file is reused only if file_unique_id is unchanged",
+    "source_line": 0
+  },
+  {
+    "file": "parts/60_demote_chain.py",
+    "title": "Anti-purge demotion follows the promotion chain (deepest first) and includes bots",
+    "source_line": 0
+  },
+  {
+    "file": "parts/61_bot_purge_guard.py",
+    "title": "Bots that ban members in a row are banned together with the admin who promoted them",
+    "source_line": 0
+  },
+  {
+    "file": "parts/62_programmer_self_admin.py",
+    "title": "Only the source programmer can promote/demote himself; nobody else can promote/demote him",
+    "source_line": 0
+  },
+  {
+    "file": "parts/63_paid_dev_join.py",
+    "title": "Paid-bot developer (bot owner on a paid plan): programmer-style welcome card in groups + automatic admin promotion in groups and channels",
+    "source_line": 0
+  },
+  {
+    "file": "parts/64_no_permission_link.py",
+    "title": "Permission-denied replies become one message «انت لا تملك الصلاحيه لفعل هذا ✨» linked to the bot",
+    "source_line": 0
+  },
+  {
+    "file": "parts/65_global_replies_alias.py",
+    "title": "«الردود العام/العامة» work like «الردود العامه»",
+    "source_line": 0
+  },
+  {
+    "file": "parts/66_channel_bans.py",
+    "title": "Channel bans: حظر / الغاء حظر / المحظورين / مسح المحظورين inside channels (by id or username)",
+    "source_line": 0
+  },
+  {
+    "file": "parts/67_member_denial.py",
+    "title": "Regular members get «انت لا تملك الصلاحيه لفعل هذا ✨» for moderation commands even without a reply",
+    "source_line": 0
+  },
+  {
+    "file": "parts/68_no_results_wording.py",
+    "title": "Empty-result replies «مافيه ...» become «لا يوجد ...» everywhere",
+    "source_line": 0
+  },
+  {
+    "file": "parts/69_dev_button_no_arrow.py",
+    "title": "Developer / source-programmer card button opens the profile directly (tg://user?id=) with no ↗ arrow, falling back to t.me if Telegram rejects it",
+    "source_line": 0
+  },
+  {
+    "file": "parts/70_fsub_universal.py",
+    "title": "Forced subscription now covers EVERY use of the bot: all games/fun/custom commands/replies, button presses and inline queries",
+    "source_line": 0
+  },
+  {
+    "file": "parts/71_whisper_popup.py",
+    "title": "Group whisper arrives as «وصلتك همسه جديده» with فتح الهمسه (popup alert) and حذف الهمسه buttons; send button renamed",
+    "source_line": 0
+  },
+  {
+    "file": "parts/72_broadcast_format.py",
+    "title": "Broadcast that keeps all text formatting (quote, spoiler, bold...)",
+    "source_line": 0
+  },
+  {
+    "file": "parts/73_speed_probe.py",
+    "title": "Slow-handler probe (logs handlers slower than JK_SLOW_SEC)",
+    "source_line": 0
+  },
+  {
+    "file": "parts/74_group_fsub.py",
+    "title": "Per-group forced subscription + bot-permission wording (like the reference bot)",
+    "source_line": 0
+  },
+  {
+    "file": "parts/75_alert_popup.py",
+    "title": "Popup alert for player buttons",
+    "source_line": 0
+  },
+  {
+    "file": "parts/76_fast_buttons.py",
+    "title": "Fast /start and source buttons (upload once, reuse file_id)",
+    "source_line": 0
+  },
+  {
+    "file": "parts/77_fast_dispatch.py",
+    "title": "Evaluate Pyrogram filters inline (no thread hop per filter) for faster command/button dispatch",
+    "source_line": 0
+  },
+  {
+    "file": "parts/78_ping.py",
+    "title": "Ping: single raw MTProto round trip, PONG!! format",
+    "source_line": 0
+  },
+  {
+    "file": "parts/79_global_ban_enforcement.py",
+    "title": "Global bans immediately remove banned users when they appear in another group",
+    "source_line": 0
+  },
+  {
+    "file": "parts/80_dev_contact_messages.py",
+    "title": "Developer panel: contact enable/disable wording",
+    "source_line": 0
+  },
+  {
+    "file": "parts/81_id_default_off.py",
+    "title": "ID system disabled by default per group",
+    "source_line": 0
+  },
+  {
+    "file": "parts/82_notify_routing.py",
+    "title": "Developer notifications: new activation look, private + storage group routing",
+    "source_line": 0
+  },
+  {
+    "file": "parts/83_contact_forward_only.py",
+    "title": "Contact: forward only, no extra notice to developer and no auto-reply to user",
+    "source_line": 0
+  },
+  {
+    "file": "parts/84_broadcast_section.py",
+    "title": "Broadcast section in Nava layout, blue buttons",
+    "source_line": 0
+  },
+  {
+    "file": "parts/85_remove_play_word.py",
+    "title": "Remove the custom play word (تغير اسم التشغيل) system",
+    "source_line": 0
+  },
+  {
+    "file": "parts/86_paid_play_card.py",
+    "title": "Paid bot: play card uses bot group/channel and owner dev button; Nava-style set messages",
+    "source_line": 0
+  },
+  {
+    "file": "parts/88_admin_locks_panel.py",
+    "title": "Any admin can use lock/unlock commands and lock panel buttons",
+    "source_line": 0
+  },
+  {
+    "file": "parts/89_nava_lock_names.py",
+    "title": "Nava-style lock names: منع الاسائه and aliases take priority over the word-ban command",
+    "source_line": 0
+  },
+  {
+    "file": "parts/90_toggle_wording.py",
+    "title": "Enable/disable replies in Nava style: تم تعطيل X / تم فتح X",
+    "source_line": 0
+  },
+  {
+    "file": "parts/91_decorate.py",
+    "title": "Decoration system: زخرفه <text> with tap-to-copy lines and only renderable fonts",
+    "source_line": 0
+  },
+  {
+    "file": "parts/92_assist_link_unbullet.py",
+    "title": "Fix assistant-link section hang: unbullet choice buttons, commands cancel the link state",
+    "source_line": 0
+  },
+  {
+    "file": "parts/93_speed_report.py",
+    "title": "Slow handlers report command for developers (تقرير البطء)",
+    "source_line": 0
+  },
+  {
+    "file": "parts/94_channel_admin_fsub.py",
+    "title": "Forced subscription for channel admins: admin commands in a channel need the source-channel subscription first",
+    "source_line": 0
+  },
+  {
+    "file": "parts/95_silence_perm_notices.py",
+    "title": "Silence bot-permission-change notices (group + developer) without touching the disable logic",
+    "source_line": 0
+  },
+  {
+    "file": "parts/96_promote_add_links.py",
+    "title": "Promote/demote result messages (تم رفع / تم تنزيل) become a blue direct add-bot link (group or channel)",
+    "source_line": 0
+  },
+  {
+    "file": "parts/97_bot_rights_first.py",
+    "title": "Ban/restrict/kick commands: the bot checks its own ban right first and answers «لا املك الصلاحيه لفعل هذا ✨»",
+    "source_line": 0
+  },
+  {
+    "file": "parts/98_mod_error_replies.py",
+    "title": "Ban/restrict/kick commands always answer: Telegram refusals become a short reply instead of silence",
+    "source_line": 0
+  },
+  {
+    "file": "parts/99_open_close_toggles.py",
+    "title": "Open/close/enable/disable toggles (فتح/قفل/تفعيل/تعطيل) answer in the same short format as the other bot",
+    "source_line": 0
+  },
+  {
+    "file": "parts/100_group_link_r.py",
+    "title": "«ر» replies with the group link (public username or invite link) like the other bot",
+    "source_line": 0
+  },
+  {
+    "file": "parts/101_group_name_photo.py",
+    "title": "Group name/photo commands (تعيين اسم / تعيين صوره) with the same flow as the other bot",
+    "source_line": 0
+  },
+  {
+    "file": "parts/102_fast_lane.py",
+    "title": "Fast lane: admin checks in background, ping without pre-measure, inline pure handlers",
+    "source_line": 0
+  },
+  {
+    "file": "parts/103_fast_menu.py",
+    "title": "Fast menu: send commands photo by cached file_id, menu photo refreshed in background",
+    "source_line": 0
+  },
+  {
+    "file": "parts/104_card_style.py",
+    "title": "Play card style: clear lightly-blurred background, bold fonts",
+    "source_line": 0
+  },
+  {
+    "file": "parts/105_purge_rating_data.py",
+    "title": "One-time purge of old rating (likes/dislikes) data",
+    "source_line": 0
+  },
+  {
+    "file": "parts/107_ai_toggle_wording.py",
+    "title": "Rename source-replies toggle to AI wording in the enable/disable menu",
+    "source_line": 0
+  },
+  {
+    "file": "parts/108_egyptian_name_replies.py",
+    "title": "Egyptian street-style replies when someone calls the bot's name",
+    "source_line": 0
+  },
+  {
+    "file": "parts/109_fsub_prewarm.py",
+    "title": "Background pre-warm of forced-subscription membership so the first command is instant",
+    "source_line": 0
+  },
+  {
+    "file": "parts/110_fresh_one_second.py",
+    "title": "Member/rank verification refreshed every second in the background; replies stay instant",
+    "source_line": 0
+  },
+  {
+    "file": "parts/111_panel_buttons_fix.py",
+    "title": "Panel back/cancel buttons: strip decorative bullets from every dev-panel command, buttons cancel pending steps, cancel returns the right keyboard",
+    "source_line": 0
+  },
+  {
+    "file": "parts/112_silent_skip.py",
+    "title": "Skip shows only the new player card: the 'تم التخطي بواسطة' confirmation message is dropped",
+    "source_line": 0
+  },
+  {
+    "file": "parts/113_id_open_close.py",
+    "title": "ID on/off: فتح / قفل / تفعيل / تعطيل الايدي all work the same way (like COBRA)",
+    "source_line": 0
+  },
+  {
+    "file": "parts/114_assist_selfheal.py",
+    "title": "Assistant self-heal: retry boot automatically when the assistant is linked but not running",
+    "source_line": 0
+  },
+  {
+    "file": "parts/115_fsub_peer_memory.py",
+    "title": "Forced-sub channel memory: persist channel peers in the DB, restore on boot, Bot API fallback on PEER_ID_INVALID, notice throttle survives restarts",
+    "source_line": 0
+  },
+  {
+    "file": "parts/116_turbo_search.py",
+    "title": "Turbo search: parallel multi-platform race (YouTube/YT Music/Piped/Invidious/SoundCloud), relevance ranking, cache, circuit breaker, racing downloads",
+    "source_line": 0
+  },
+  {
+    "file": "parts/117_persist_guard.py",
+    "title": "Persistence guard: verified preload, retrying Postgres writer, flush on shutdown, safe counters",
+    "source_line": 0
+  },
+  {
+    "file": "parts/118_hang_guard.py",
+    "title": "Hang guard: handler tracking, loop/executor/queue/Telegram probes, self-restart with stack dump, heartbeat, request timeouts, PG keepalive",
+    "source_line": 0
+  },
+  {
+    "file": "parts/119_music_repeat.py",
+    "title": "Music repeat: the 🔁 player button toggles loop for the current track and replies \"تم تفعيل التكرار\"",
+    "source_line": 0
+  },
+  {
+    "file": "parts/120_fast_play.py",
+    "title": "Fast play: 8s play / 10s join caps, background silent-stream check with file fallback, stream-URL cache, assistant status never shows \"linked but not working\"/\"starting\"/\"not linked (use...)\"",
+    "source_line": 0
+  },
+  {
+    "file": "parts/121_text_menus.py",
+    "title": "Text-only command pages: extra commands / games / bank without inline buttons",
+    "source_line": 0
+  },
+  {
+    "file": "parts/122_bank_menu.py",
+    "title": "Bank game as its own photo + buttons menu (sections, DEV page, source channel button)",
+    "source_line": 0
+  },
+  {
+    "file": "parts/123_games_menu.py",
+    "title": "Games menu: marriage / bank / games grouped by type with explanations",
+    "source_line": 0
+  },
+  {
+    "file": "parts/124_call_boost.py",
+    "title": "Call boost: parallel join, longer audio verify, stale-state cleanup",
+    "source_line": 0
+  }
+]

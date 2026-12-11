@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+bot/.codecache/
+*.session
+*.session-journal
+
+# Runtime databases may contain user and bot data; do not publish them
+data/*.db

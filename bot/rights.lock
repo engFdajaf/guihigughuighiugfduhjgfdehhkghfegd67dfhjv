@@ -1,0 +1,23 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "bot/rights_guard.py": "5f46e519e31f5258a4e1ffd33a3300ea229c4bf729b1982115771a5095339c31",
+    "bot/hooks.py": "2ecd255fdcb8f7323bdb6e23c3df76d36f33f1bc14e6c4ed7359611dda8e8e94",
+    "bot/loader.py": "d470920c1ae7f9d05ee726a18be968dceccbbc8387a7f0f9fe7ccf8f835d3d55",
+    "bot/parts/06_fun.py": "fb33fedc11c76c032a0162cce273aca1241929f0d826f0acec0a82810fd56966",
+    "bot/parts/07_games.py": "ec9b332fe08ae0b9fc373603ecfb173cc10ea50b953d0dea3c7eb03f587dec5f",
+    "bot/parts/00_core.py": "bb05ee9d01aa91e1d10c7f749b161e04dac7f946bb875f235b57183ad4362e9b",
+    "bot/parts/11_ranks_welcome.py": "872aeb3d15891f10950b969f694ecbb9a8a42efea43abc2b8c57f7b2b4f2cf8e",
+    "bot/parts/12_source_identity.py": "f4849d7f8fb0b2534472bdaec8d3f4e77ef27a8fafd914ff2bfa22370da69755",
+    "bot/parts/13_assistant_player.py": "4758590fd36e763f168d9d2ed945ce94c1c37a1e5db286133768ab0712380c48",
+    "bot/parts/18_moderator_addons.py": "32498e062e76a131c5f419eaa3f7914bb14badbe0f6d9bd2ce85cbb7e7a59470",
+    "bot/parts/21_source_programmer.py": "ec1d99ff21018fccf80da8565d9f4f64ac9ef3650795647a7df3d0d341632bb0",
+    "bot/parts/22_factory_panel.py": "fe50d10b1ad79b613dd107e441112f3e2f5ccc1c9ad57e4b11750b00a9b4215a",
+    "factory/config.py": "adc591352cb95da583457a4a01f6e6bafebd638043287b358be6f60565b819c5",
+    "factory/app.py": "391868ba7f7d04005af2328e530f13d7b7f197b06053887d9d4f0ed14b1cf9b5",
+    "factory/runner.py": "ec4bc8413ebaacad00cac4982e859f691a41a89d03ac50a8d5b1e1b3efba483c",
+    "factory/handlers/source_assets.py": "7fdbc3a807ca0a73380294e6c6496877fba8dbea957426fc916652bafe68df08",
+    "factory/handlers/source_info.py": "527b1b664631420e6b37a5da3350f996627e06fde38e1080eb90fa8bae94d667",
+    "run_factory.py": "8183f20af991329c1a1ea9b1e5fd6ced0642c9b8ac27a06f4e47fc5c6cc18b33"
+  }
+}
