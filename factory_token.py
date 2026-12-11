@@ -11,7 +11,7 @@ FACTORY_TOKEN = os.getenv("FACTORY_TOKEN", "")
 
 # بيانات Telegram API (من my.telegram.org)
 API_ID = 15263491
-API_HASH = "f6cf6c2263f1e933f24d86bf02311467"
+API_HASH = os.getenv("API_HASH", "")
 
 # التخزين الافتراضي محلي وجديد. يمكن استبداله اختياريًا بـ PostgreSQL عبر DATABASE_URL.
 DATABASE_URL = "sqlite:///data/bot_storage.sqlite3"
